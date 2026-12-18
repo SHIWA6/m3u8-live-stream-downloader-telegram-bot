@@ -1,0 +1,11 @@
+venv/
+.env
+recordings/
+__pycache__/
+*.pyc
+*.ts
+*.mp4
+*.jpg
+*.db
+*.db-wal
+*.db-shm
